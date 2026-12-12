@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Hồ sơ tháng t là mẫu cùng phân phối với dữ liệu kiểm định (thống kê: PSI lớn nhất trong 4 đặc trưng) | Phân phối đầu vào tháng t đã đổi | 0,01 | Một phía (PSI lớn) |
+| Đặc trưng × tháng | Đặc trưng đó trong tháng đó phân phối như lúc kiểm định | Phân phối khác | 0,05 (kèm Bonferroni và Benjamini–Hochberg) | Một phía (chi bình phương lớn) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt giữ ở mức của T1–T2 | Tỷ lệ đã tăng hoặc giảm | CUSUM k = 0,5, h = 5 (ARL0 ≈ 465 mỗi phía) | Hai phía |
+| DI giới tính tháng t | DI = 0,80 | DI khác 0,80 | 0,05 (khoảng tin cậy 95%) | Hai phía |
 
 ## 1 · PSI dưới H0
 
