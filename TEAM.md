@@ -6,15 +6,15 @@
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV (nhóm thống nhất ghi thống nhất theo bảng thành viên Ngày 9–10). Ghi phần việc ở Lab 11 và capstone vào cột Phân công.
+Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 11 và capstone vào cột Phân công.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | dpduc313 | Đậu Phúc Đức | 2A202603580 | Lab 11 Phần A bước 1–6 (đăng ký DriverFast 2.0, 6 tháng giám sát, điều tra T6, giám sát con người, đối chiếu ca thật Knight Capital/Apple Card/SR 11-7, `bao-cao-vong-doi.md`, `lab-11.md`) và đăng ký trước Phần B Mục 0 (`3752557`) |
-| 2 | thangdktd | Nguyễn Hồng Thắng | 2A202603829 | Hoàn thiện 3 chu trình Ngày 11 (`ngay-11/cong-phe-duyet.csv`, `ngay-11/tai-hien.csv`, `ngay-11/nguong.csv` — commit `d39fb5c`) |
-| 3 | VOX304 | Võ Công Minh | 2A202603520 | Đối chiếu nền Charter Ngày 2–10, rà soát khung 3 tuyến và kết nối quản trị vòng đời với Checkpoint 2–3 |
-| 4 | vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Hoàn thiện trọn bộ Lab 11 Phần B (`kiem_dinh.py tat-ca`, 4 tệp `ket-qua/phan-b-*.md`, `ngay-11/lab-11-phan-b/tra-loi.md` Mục 1–8), Phần C điểm thưởng (`nang_cao.py tat-ca`, `ngay-11/lab-11-phan-c/tra-loi.md`), Capstone Ngày 11 (`ma-tran-kiem-soat.csv`, `charter-v0.md` Ngày 2–11), `TEAM.md` và tự kiểm `labkit --phan-b --capstone` |
-| 5 | congcoderht | Trương Việt Công | | Rà soát trước khi nộp: đối chiếu quyết định điều tra ở tháng 3 và tạm dừng ở tháng 4 trong báo cáo với số liệu giám sát và ngưỡng đã đặt. |
+| 1 | dpduc313 | | | Lab 11 Phần A bước 1–6 (đăng ký DriverFast 2.0, 6 tháng giám sát, điều tra T6, giám sát con người, đối chiếu ca thật Knight Capital/Apple Card/SR 11-7, `bao-cao-vong-doi.md`, `lab-11.md`) và đăng ký trước Phần B Mục 0 (`3752557`) |
+| 2 | thangdktd | | | Hoàn thiện 3 chu trình Ngày 11 (`ngay-11/cong-phe-duyet.csv`, `ngay-11/tai-hien.csv`, `ngay-11/nguong.csv` — commit `d39fb5c`) |
+| 3 | VOX304 | | | Đối chiếu nền Charter Ngày 2–10, rà soát khung 3 tuyến và kết nối quản trị vòng đời với Checkpoint 2–3 |
+| 4 | vinhnk2753-blip | | | Hoàn thiện trọn bộ Lab 11 Phần B (`kiem_dinh.py tat-ca`, 4 tệp `ket-qua/phan-b-*.md`, `ngay-11/lab-11-phan-b/tra-loi.md` Mục 1–8), Phần C điểm thưởng (`nang_cao.py tat-ca`, `ngay-11/lab-11-phan-c/tra-loi.md`), Capstone Ngày 11 (`ma-tran-kiem-soat.csv`, `charter-v0.md` Ngày 2–11), `TEAM.md` và tự kiểm `labkit --phan-b --capstone` |
+| 5 | congcoderht | | | Rà soát trước khi nộp: đối chiếu quyết định điều tra ở tháng 3 và tạm dừng ở tháng 4 trong báo cáo với số liệu giám sát và ngưỡng đã đặt. |
 
 ## Vai trong ba chu trình và Lab 11
 
