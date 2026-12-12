@@ -13,4 +13,4 @@
 - SEC, lệnh Knight Capital Americas LLC, File No. 3-15570 (16/10/2013), đoạn 15 và 19: 97 email, lỗ hơn 460 triệu USD, phạt 12 triệu USD. https://www.sec.gov/litigation/admin/2013/34-70694.pdf
 - NYDFS, Report on Apple Card Investigation (3/2021), mục III.a: gần 400.000 người nộp đơn, không thấy vi phạm luật cho vay công bằng. https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf
 - Federal Reserve, SR 11-7 kèm Supervisory Guidance on Model Risk Management (4/4/2011), mục V. https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf
-- Trợ lý AI: Claude Code (Claude Sonnet 5.5) soạn nháp các mục của Lab; số chép từ `ket-qua/`, ba ca thật đã đối chiếu với ba văn bản trên.
+- Trợ lý AI: Claude Code (Claude Sonnet 5.5) soạn nháp các mục Phần A; trong lượt hoàn thiện Phần B, Phần C và Capstone (`@vinhnk2753-blip`), trợ lý AI hỗ trợ tổng hợp tờ trả lời, ma trận kiểm soát và Charter Ngày 11 — mọi con số đều chạy trực tiếp từ `scripts/kiem_dinh.py`, `scripts/nang_cao.py` và đối chiếu khớp với `ket-qua/phan-b-*.md`, `ket-qua/phan-c-*.md`, `du-lieu/epic-covid-canh-bao.csv` cùng ba văn bản gốc trên.
