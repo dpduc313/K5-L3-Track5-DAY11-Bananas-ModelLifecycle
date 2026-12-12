@@ -14,6 +14,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV (nhó
 | 2 | thangdktd | Nguyễn Hồng Thắng | 2A202603829 | Hoàn thiện 3 chu trình Ngày 11 (`ngay-11/cong-phe-duyet.csv`, `ngay-11/tai-hien.csv`, `ngay-11/nguong.csv` — commit `d39fb5c`) |
 | 3 | VOX304 | Võ Công Minh | 2A202603520 | Đối chiếu nền Charter Ngày 2–10, rà soát khung 3 tuyến và kết nối quản trị vòng đời với Checkpoint 2–3 |
 | 4 | vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Hoàn thiện trọn bộ Lab 11 Phần B (`kiem_dinh.py tat-ca`, 4 tệp `ket-qua/phan-b-*.md`, `ngay-11/lab-11-phan-b/tra-loi.md` Mục 1–8), Phần C điểm thưởng (`nang_cao.py tat-ca`, `ngay-11/lab-11-phan-c/tra-loi.md`), Capstone Ngày 11 (`ma-tran-kiem-soat.csv`, `charter-v0.md` Ngày 2–11), `TEAM.md` và tự kiểm `labkit --phan-b --capstone` |
+| 5 | congcoderht | Trương Việt Công | | Rà soát trước khi nộp: đối chiếu quyết định điều tra ở tháng 3 và tạm dừng ở tháng 4 trong báo cáo với số liệu giám sát và ngưỡng đã đặt. |
 
 ## Vai trong ba chu trình và Lab 11
 
@@ -49,3 +50,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Chạy và đối chiếu trọn bộ Lab 11 Phần B (PSI bootstrap vs χ², đa kiểm định Bonferroni/BH, CUSUM, lực kiểm định DI, bắt 6 lỗi monitoring theatre, bài đọc Epic/COVID và EEOC) cùng Phần C điểm thưởng (CBPE, split conformal, ký số cấu hình OMS/HMAC); hoàn thiện ma trận kiểm soát vòng đời `capstone/khung-ai/ma-tran-kiem-soat.csv`, chép và bổ sung `## Vòng đời mô hình` vào `capstone/van-hanh/charter-v0.md`, cập nhật `TEAM.md` và chạy tự kiểm toàn diện.
 - Điều học được: Kiểm định giả thuyết giúp tách tín hiệu thật khỏi nhiễu lấy mẫu (loại báo động sai `T5 × Loại xe`, giải thích báo động sai CUSUM T2 bằng `ARL0 ≈ 465`, tính đủ lực cần `362` nữ cho DI `0.80`), trong khi kỹ thuật CBPE/conformal đều suy yếu dưới trôi khái niệm (T4) còn ký số cấu hình chặn đứng thay đổi không duyệt (T6) ngay trước khi chạy.
+
+### @congcoderht
+
+- Việc đã làm: Đối chiếu số liệu trong `ket-qua/theo-doi.csv` với ngưỡng của nhóm và nhật ký giám sát. Ở T3, PSI số năm kinh nghiệm là 0.17, nằm giữa ngưỡng cảnh báo 0.10 và ngưỡng dừng 0.25, nên quyết định điều tra phù hợp. Ở T4, PSI điểm bài kiểm tra lên 1.29 và tỷ lệ khớp giảm còn 0.57, thấp hơn ngưỡng dừng 0.60, nên nhóm tạm dừng mô hình.
+- Điều học được: Khi thấy PSI tăng, mình cần xem đặc trưng nào thay đổi và kiểm tra tỷ lệ khớp. Ở T3, chiến dịch tuyển tài xế mới làm thay đổi phân bố số năm kinh nghiệm. Ở T4, việc đổi đề thi làm thay đổi ý nghĩa của điểm số và đề xuất của mô hình ít khớp với quyết định của người duyệt hơn.
