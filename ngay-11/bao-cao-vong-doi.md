@@ -4,15 +4,15 @@
 
 ## 1. Sổ đăng ký mô hình
 
-- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: …
-- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: …
-- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: …
+- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: 2.0, mã băm `2d8267ed`, ngưỡng duyệt 0.50.
+- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: `NHOM_PT` thử đưa thẳng từ `PHAT_TRIEN` sang `VAN_HANH`; cổng từ chối vì nhảy cóc giai đoạn, người phát triển tự duyệt, thiếu `EV-CN` và `EV-GS`, không có ghi chú.
+- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: Ủy ban Quản trị AI (`UB_AI`), dựa trên `EV-KD`, `EV-GS`, `EV-CN`; trước đó `CHU_HT` duyệt sang kiểm định với `EV-DS`, `EV-CB`, `EV-MC`.
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: …
-- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): …
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: …
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4, gồm PSI đầu vào 1.29, tỷ lệ khớp 0.57 và lệch tỷ lệ duyệt 0.32.
+- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): TD-03, Phòng Đào tạo đổi bộ đề bài kiểm tra sang đề B mà không báo cho chủ mô hình; PSI điểm bài kiểm tra 1.29.
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: ứng viên nữ mới vào nghề (TD-05). Số nữ tăng lên 283, 0.77 trong số đó có từ 2 năm kinh nghiệm trở xuống, tỷ lệ đề xuất duyệt nữ 0.47 so với nam 0.56, DI 0.83.
 
 ## 3. Điều tra tháng 6
 
